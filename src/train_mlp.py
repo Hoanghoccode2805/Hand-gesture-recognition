@@ -54,8 +54,8 @@ def main():
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(model.parameters(), lr = 0.001)
 
-    # 3. TRAINING LOOP (50 EPOCHS)
-    epochs = 70
+    # 3. TRAINING LOOP (100 EPOCHS)
+    epochs = 100
     for epoch in range(1, epochs + 1):
         model.train()
         train_loss = 0.0
